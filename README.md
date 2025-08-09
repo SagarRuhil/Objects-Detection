@@ -21,7 +21,12 @@ This is a simple yet advanced object detection web application built using **Ten
 2. Open `index.html` in your browser.
 
 ## 📷 Screenshot
-(Add your screenshot here)
+(<img width="904" height="792" alt="image" src="https://github.com/user-attachments/assets/d72de6dc-b068-4358-87aa-a75aa0bc5722" />
+
+
+<img width="875" height="793" alt="image" src="https://github.com/user-attachments/assets/3c71860a-a74a-48e4-94e7-7e48811ace4a" />
+
+)
 
 ## 📜 License
 This project is open-source and free to use.
